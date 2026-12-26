@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aura Tosuau Care Enterprise | Personal Care &amp; Wellness, Melaka</title>
+  <meta name="description" content="AURA TOSUAU CARE ENTERPRISE is a Melaka-based personal care and wellness brand supported by its own proprietary digital commerce and membership software platform.">
+  <meta name="theme-color" content="#f7f3ea">
+  <link rel="canonical" href="https://auratosuau.com/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f5f4a'/%3E%3Cpath d='M32 12c9 8 14 15 14 23a14 14 0 0 1-28 0c0-8 5-15 14-23z' fill='%23f3ecdc'/%3E%3Cpath d='M32 22v22M32 32l-6-5M32 37l6-5' stroke='%234f5f4a' stroke-width='2.5' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --ivory: #f7f3ea;
+      --ivory-deep: #efe8d9;
+      --paper: #fbf9f4;
+      --sage: #6f8068;
+      --sage-deep: #46543f;
+      --sage-soft: #dfe5d6;
+      --charcoal: #2b2a27;
+      --ink-soft: #5b5852;
+      --line: #e2dac9;
+      --clay: #b08a63;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+      --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --radius: 18px;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      color: var(--charcoal);
+      background: var(--ivory);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    img, svg { display: block; max-width: 100%; }
+    a { color: var(--sage-deep); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: var(--charcoal); }
+    :focus-visible { outline: 2px solid var(--sage-deep); outline-offset: 3px; border-radius: 4px; }
+    .skip { position: absolute; left: -9999px; top: 0; background: var(--charcoal); color: #fff; padding: 10px 16px; z-index: 100; }
+    .skip:focus { left: 12px; top: 12px; }
+    .wrap { width: min(100% - 40px, var(--max)); margin-inline: auto; }
+
+    /* Header */
+    .site-header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(247, 243, 234, 0.88);
+      backdrop-filter: saturate(140%) blur(10px);
+      -webkit-backdrop-filter: saturate(140%) blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--charcoal); }
+    .brand-mark { width: 38px; height: 38px; flex: none; }
+    .brand-name { font-family: var(--serif); font-size: 1.05rem; letter-spacing: 0.06em; line-height: 1.15; }
+    .brand-name small { display: block; font-family: var(--sans); font-size: 0.66rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-soft); margin-top: 2px; }
+    .nav-links { display: flex; align-items: center; gap: 28px; list-style: none; margin: 0; padding: 0; }
+    .nav-links a { text-decoration: none; font-size: 0.92rem; color: var(--ink-soft); }
+    .nav-links a:hover { color: var(--charcoal); }
+    .nav-links .cta { color: var(--paper); background: var(--sage-deep); padding: 9px 18px; border-radius: 999px; }
+    .nav-links .cta:hover { background: var(--charcoal); color: #fff; }
+    .menu-toggle { display: none; }
+
+    /* Hero */
+    .hero { position: relative; overflow: hidden; padding: 96px 0 88px; }
+    .hero::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background:
+        radial-gradient(60% 55% at 85% 20%, rgba(111, 128, 104, 0.18), transparent 70%),
+        radial-gradient(45% 45% at 5% 95%, rgba(176, 138, 99, 0.14), transparent 70%);
+    }
+    .hero-grid { position: relative; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size: 0.76rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--sage-deep); margin: 0 0 20px; }
+    .eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--sage); }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 500; letter-spacing: -0.01em; line-height: 1.15; margin: 0; }
+    h1 { font-size: clamp(2.4rem, 5.2vw, 4rem); }
+    h1 em { font-style: italic; color: var(--sage-deep); }
+    .lead { font-size: 1.15rem; color: var(--ink-soft); max-width: 36em; margin: 24px 0 0; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 24px; border-radius: 999px; text-decoration: none; font-size: 0.95rem; border: 1px solid transparent; transition: background .2s, color .2s, border-color .2s; }
+    .btn-primary { background: var(--sage-deep); color: var(--paper); }
+    .btn-primary:hover { background: var(--charcoal); color: #fff; }
+    .btn-ghost { border-color: var(--sage); color: var(--sage-deep); }
+    .btn-ghost:hover { border-color: var(--charcoal); color: var(--charcoal); }
+    .hero-art { position: relative; aspect-ratio: 4 / 5; border-radius: 220px 220px var(--radius) var(--radius); background: linear-gradient(170deg, #e7eadf 0%, #d6ddcc 55%, #c6d0ba 100%); border: 1px solid var(--line); overflow: hidden; box-shadow: 0 30px 60px -40px rgba(43, 42, 39, 0.45); }
+    .hero-art svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .hero-caption { position: absolute; left: 22px; right: 22px; bottom: 22px; background: rgba(251, 249, 244, 0.86); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; font-size: 0.86rem; color: var(--ink-soft); }
+    .hero-caption strong { display: block; color: var(--charcoal); font-family: var(--serif); font-weight: 500; font-size: 1rem; }
+
+    /* Sections */
+    section { padding: 88px 0; }
+    .section-head { max-width: 680px; margin-bottom: 44px; }
+    h2 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); }
+    .section-head p { color: var(--ink-soft); font-size: 1.05rem; margin: 18px 0 0; }
+    .alt { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px 28px; }
+    .alt .card { background: var(--ivory); }
+    .icon { width: 46px; height: 46px; border-radius: 14px; background: var(--sage-soft); display: grid; place-items: center; margin-bottom: 22px; }
+    .icon svg { width: 24px; height: 24px; stroke: var(--sage-deep); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .card h3 { font-size: 1.3rem; margin-bottom: 10px; }
+    .card p { margin: 0; color: var(--ink-soft); font-size: 0.98rem; }
+
+    /* Platform */
+    .split { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 56px; align-items: start; }
+    .feature-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+    .feature-list li { display: grid; grid-template-columns: 44px 1fr; gap: 18px; padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); }
+    .num { font-family: var(--serif); font-size: 1.1rem; color: var(--sage-deep); width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--sage); display: grid; place-items: center; }
+    .feature-list h3 { font-size: 1.2rem; margin-bottom: 6px; }
+    .feature-list p { margin: 0; color: var(--ink-soft); font-size: 0.97rem; }
+
+    /* Security */
+    .security { background: var(--charcoal); color: #ece7dc; }
+    .security h2 { color: #f7f3ea; }
+    .security .eyebrow { color: #b9c7ae; }
+    .security .eyebrow::before { background: #b9c7ae; }
+    .security .section-head p { color: #bdb8ad; }
+    .sec-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .sec-item { border: 1px solid rgba(236, 231, 220, 0.14); border-radius: var(--radius); padding: 26px; background: rgba(255, 255, 255, 0.03); }
+    .sec-item h3 { font-size: 1.2rem; color: #f7f3ea; margin-bottom: 8px; }
+    .sec-item p { margin: 0; color: #bdb8ad; font-size: 0.97rem; }
+    .disclosure { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; padding: 24px 28px; border-radius: var(--radius); background: rgba(185, 199, 174, 0.12); border: 1px solid rgba(185, 199, 174, 0.28); }
+    .disclosure p { margin: 0; color: #d9d4c8; max-width: 46em; }
+    .disclosure a.btn { background: #e7eadf; color: var(--sage-deep); }
+    .disclosure a.btn:hover { background: #fff; color: var(--charcoal); }
+    .security a { color: #dfe5d6; }
+
+    /* Contact */
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .info { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 32px; }
+    .info h3 { font-size: 1.3rem; margin-bottom: 18px; }
+    dl { margin: 0; display: grid; gap: 16px; }
+    dt { font-size: 0.74rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--sage-deep); margin-bottom: 4px; }
+    dd { margin: 0; color: var(--charcoal); }
+    address { font-style: normal; }
+    .contact-card { display: block; text-decoration: none; border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; background: var(--ivory); transition: border-color .2s; }
+    .contact-card + .contact-card { margin-top: 14px; }
+    .contact-card:hover { border-color: var(--sage); }
+    .contact-card span { display: block; font-size: 0.8rem; color: var(--ink-soft); margin-bottom: 4px; }
+    .contact-card strong { font-weight: 600; font-size: 1.05rem; color: var(--sage-deep); word-break: break-all; }
+
+    /* Footer */
+    footer { background: var(--ivory-deep); border-top: 1px solid var(--line); padding: 44px 0; color: var(--ink-soft); font-size: 0.9rem; }
+    .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px 40px; }
+    footer p { margin: 0 0 6px; }
+    footer .legal { font-family: var(--serif); color: var(--charcoal); font-size: 1rem; }
+
+    @media (max-width: 900px) {
+      .hero-grid, .split { grid-template-columns: 1fr; gap: 40px; }
+      .hero-art { max-width: 420px; aspect-ratio: 5 / 4; border-radius: 160px 160px var(--radius) var(--radius); }
+      .cards { grid-template-columns: 1fr; }
+      .sec-grid, .contact-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .menu-toggle { display: block; }
+      .menu-toggle summary { list-style: none; cursor: pointer; border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; font-size: 0.9rem; color: var(--charcoal); }
+      .menu-toggle summary::-webkit-details-marker { display: none; }
+      .menu-toggle[open] .mobile-menu { display: flex; }
+      .mobile-menu { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; background: var(--paper); border-bottom: 1px solid var(--line); padding: 8px 20px 16px; }
+      .mobile-menu a { padding: 12px 0; text-decoration: none; color: var(--charcoal); border-bottom: 1px solid var(--line); }
+      .mobile-menu a:last-child { border-bottom: 0; }
+      section { padding: 68px 0; }
+      .hero { padding: 64px 0 60px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#overview" aria-label="Aura Tosuau Care Enterprise, home">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#4f5f4a"/><path d="M32 12c9 8 14 15 14 23a14 14 0 0 1-28 0c0-8 5-15 14-23z" fill="#f3ecdc"/><path d="M32 22v22M32 32l-6-5M32 37l6-5" stroke="#4f5f4a" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg>
+        <span class="brand-name">Aura Tosuau Care<small>Enterprise &middot; Melaka</small></span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#wellness">Personal Care &amp; Wellness</a></li>
+          <li><a href="#platform">Digital Platform</a></li>
+          <li><a href="#security">Security &amp; Governance</a></li>
+          <li><a class="cta" href="#contact">Contact</a></li>
+        </ul>
+        <details class="menu-toggle">
+          <summary aria-label="Open menu">Menu</summary>
+          <div class="mobile-menu">
+            <a href="#overview">Overview</a>
+            <a href="#wellness">Personal Care &amp; Wellness</a>
+            <a href="#platform">Digital Platform</a>
+            <a href="#security">Security &amp; Governance</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </details>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="overview" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Overview</p>
+          <h1 id="hero-title">Everyday personal care, <em>thoughtfully made</em> in Melaka.</h1>
+          <p class="lead">Aura Tosuau Care Enterprise is a Melaka-based personal care and wellness brand, supported by its own proprietary digital commerce and membership software platform.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#wellness">Explore our care philosophy</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Abstract illustration of a botanical leaf motif in sage and ivory tones">
+          <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <circle cx="200" cy="210" r="140" fill="#f7f3ea" opacity="0.55"/>
+            <circle cx="200" cy="210" r="100" fill="none" stroke="#6f8068" stroke-width="1" opacity="0.6"/>
+            <path d="M200 90c55 50 80 95 80 140a80 80 0 0 1-160 0c0-45 25-90 80-140z" fill="#46543f" opacity="0.88"/>
+            <path d="M200 140v210" stroke="#f3ecdc" stroke-width="3" stroke-linecap="round"/>
+            <path d="M200 200l-38-30M200 245l38-30M200 290l-38-30" stroke="#f3ecdc" stroke-width="3" stroke-linecap="round" fill="none"/>
+            <path d="M70 400c40-30 90-30 130 0s90 30 130 0" stroke="#b08a63" stroke-width="1.5" fill="none" opacity="0.7"/>
+          </svg>
+          <div class="hero-caption"><strong>AURA TOSUAU CARE ENTERPRISE</strong>Personal care &amp; wellness &middot; Ayer Keroh, Melaka, Malaysia</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="wellness" aria-labelledby="wellness-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Personal Care &amp; Wellness</p>
+          <h2 id="wellness-title">Care that fits naturally into everyday life</h2>
+          <p>We focus on personal care and wellness products designed around daily routines, offered directly to our customers with clear, honest information about what goes into them.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c4 3.5 6 6.8 6 10a6 6 0 0 1-12 0c0-3.2 2-6.5 6-10z"/><path d="M12 9v8M12 13l-2.5-2M12 15l2.5-2"/></svg></div>
+            <h3>Thoughtful everyday formulations</h3>
+            <p>Our care formulations are developed with everyday use in mind, balancing gentle, considered ingredients with a pleasant, simple experience.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h16l-1.2 11a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg></div>
+            <h3>Direct-to-customer retail</h3>
+            <p>We sell directly to our customers, which keeps the relationship close and lets us take responsibility for the experience from first enquiry to delivery.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 16h5"/></svg></div>
+            <h3>Transparent ingredient standards</h3>
+            <p>We are committed to transparent ingredient standards, so customers can understand what a product contains and make informed choices for their care routine.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="platform" aria-labelledby="platform-title">
+      <div class="wrap split">
+        <div class="section-head">
+          <p class="eyebrow">Proprietary Digital Platform</p>
+          <h2 id="platform-title">Our own software, built and maintained by our team</h2>
+          <p>Behind the brand is an in-house digital platform that supports how we sell, serve members and run day-to-day operations. Building it ourselves lets us shape the customer experience and keep operational control in our own hands.</p>
+        </div>
+        <ol class="feature-list">
+          <li>
+            <span class="num" aria-hidden="true">01</span>
+            <div><h3>In-house storefront</h3><p>Our own online storefront presents our personal care and wellness range and handles direct-to-customer ordering.</p></div>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">02</span>
+            <div><h3>Member portal</h3><p>A dedicated member portal gives customers a place to manage their relationship with the brand and their account details.</p></div>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">03</span>
+            <div><h3>Order fulfilment &amp; inventory operations</h3><p>Internal operations software supports order fulfilment and inventory management, helping our team keep stock and orders organised.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="security" id="security" aria-labelledby="security-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Security &amp; Governance</p>
+          <h2 id="security-title">Application security &amp; data protection</h2>
+          <p>Because we operate our own commerce and membership platform, protecting the systems and the customer information they hold is part of how we build and run the business.</p>
+        </div>
+        <div class="sec-grid">
+          <div class="sec-item">
+            <h3>Secure coding review</h3>
+            <p>Changes to our in-house software are reviewed with security in mind before they reach production.</p>
+          </div>
+          <div class="sec-item">
+            <h3>Access controls</h3>
+            <p>Access to internal systems and operational data is limited to the people who need it for their role.</p>
+          </div>
+          <div class="sec-item">
+            <h3>Customer data protection</h3>
+            <p>We handle customer information with care, collecting and using it for the purposes of serving our customers and running our operations.</p>
+          </div>
+          <div class="sec-item">
+            <h3>Responsible vulnerability disclosure</h3>
+            <p>Security researchers and customers who believe they have found a vulnerability are welcome to report it to our technology and security team.</p>
+          </div>
+        </div>
+        <div class="disclosure">
+          <p>To report a security concern or suspected vulnerability, please contact <a href="mailto:daniel@auratosuau.com">daniel@auratosuau.com</a>. Please include enough detail for us to understand and reproduce the issue, and avoid accessing or modifying other people's data.</p>
+          <a class="btn" href="mailto:daniel@auratosuau.com?subject=Vulnerability%20disclosure">Report a vulnerability</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Contact &amp; corporate information</h2>
+          <p>For general enquiries, orders and operations, or for technology and security matters, please reach us by email.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="info">
+            <h3>Corporate information</h3>
+            <dl>
+              <div><dt>Legal name</dt><dd>AURA TOSUAU CARE ENTERPRISE</dd></div>
+              <div><dt>Business registration</dt><dd>SSM 202603180292 (IP0628680-V)</dd></div>
+              <div><dt>Registration</dt><dd>Registered in Malaysia under the Registration of Businesses Act 1956</dd></div>
+              <div><dt>Registered address</dt><dd><address>No 502J Lorong Utama 4, Taman Ayer Keroh Height,<br>75450 Ayer Keroh, Melaka, Malaysia</address></dd></div>
+            </dl>
+          </div>
+          <div class="info">
+            <h3>Email us</h3>
+            <a class="contact-card" href="mailto:hannah@auratosuau.com">
+              <span>General &amp; Operations</span>
+              <strong>hannah@auratosuau.com</strong>
+            </a>
+            <a class="contact-card" href="mailto:daniel@auratosuau.com">
+              <span>Technology &amp; Security</span>
+              <strong>daniel@auratosuau.com</strong>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-grid">
+      <div>
+        <p class="legal">&copy; 2026 AURA TOSUAU CARE ENTERPRISE</p>
+        <p>SSM 202603180292 (IP0628680-V) &middot; Registered in Malaysia under the Registration of Businesses Act 1956</p>
+      </div>
+      <div>
+        <p>No 502J Lorong Utama 4, Taman Ayer Keroh Height, 75450 Ayer Keroh, Melaka, Malaysia</p>
+        <p><a href="mailto:hannah@auratosuau.com">hannah@auratosuau.com</a> &middot; <a href="mailto:daniel@auratosuau.com">daniel@auratosuau.com</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
